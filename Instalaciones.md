@@ -5,7 +5,7 @@
 ...
 npm install
 o
-yan install
+yarn install
 ...
 
-3. Ejecutar ```npm start´´´
+3. Ejecutar ```npm start```
